@@ -12,7 +12,7 @@ $a = "sss"; // Priradenie textu do premennej
 echo $a; // Vypísanie premennej
 
 if ($a === "sss") {
-	echo $a . "xxx";
+	echo $a . "xxx"; // vypísanie premennej $a s reťazcom "xxx"
 	// vykoná sa ak je podmienka splnená
 } elseif ($a !== "aaa") {
 	// vykoná sa ak je prvá podmienka nesplnená a druhá splnená
