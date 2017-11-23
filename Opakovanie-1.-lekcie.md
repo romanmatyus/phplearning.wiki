@@ -6,9 +6,12 @@ Napíš program ktorý bude používať premennú $name a $surname.
 ## Pomocné úkážky
 
 ```php
-if (/* podmienka*/) {
+$a = "sss"; // Priradenie textu do premennej
+echo $a; // Vypísanie premennej
+
+if ($a === "sss") {
 	// vykoná sa ak je podmienka splnená
-} elseif (/* iná podmienka */) {
+} elseif ($a !== "aaa") {
 	// vykoná sa ak je prvá podmienka nesplnená a druhá splnená
 } else {
 	// vykoná sa ak nie je žiadna podmienka splnená
