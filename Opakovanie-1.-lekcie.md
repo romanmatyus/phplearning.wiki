@@ -32,5 +32,10 @@ if ($a === "sss") {
 
 V premennej `$age` bude celé číslo.
 
-- Ak bude číslo menšie ako `3`, vypíše sa *Si batola*.
-- Ak bude číslo menšie alebo rovné ako `10`, vypíše sa *Si batola*.
+- Ak bude číslo menšie alebo rovné `0`, vypíše sa *nenarodený*.
+- Ak bude číslo menšie alebo rovné `1`, vypíše sa *novorodenec*.
+- Ak bude číslo menšie ako `6`, vypíše sa *predškolák*.
+- Ak bude číslo menšie ako `16`, vypíše sa *zš*.
+- Ak bude číslo menšie ako `18`, vypíše sa *mladistvý*.
+- Ak bude číslo menšie ako `120`, vypíše sa *dospelák*.
+- Ak bude číslo väčšie alebo rovné `120`, vypíše sa *mŕtvola*.
