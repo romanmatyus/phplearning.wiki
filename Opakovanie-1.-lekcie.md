@@ -4,6 +4,7 @@ Napíš program ktorý bude používať premennú $name a $surname.
 
 - Ak bude v premennej `$name` "Michal", program vypíše meno a priezvisko oddelené medzerou.
 - Ak bude v premennej `$name` "Danka", program vypíše meno a priezvisko oddelené medzerou s príponou "ová".
+- Ak nebude v premennej `$name` "Michal" ani "Danka", vypíše sa *nepoznám*.
 
 ## Pomocné úkážky
 
@@ -29,3 +30,7 @@ if ($a === "sss") {
 
 # 2. Zadanie
 
+V premennej `$age` bude celé číslo.
+
+- Ak bude číslo menšie ako `3`, vypíše sa *Si batola*.
+- Ak bude číslo menšie alebo rovné ako `10`, vypíše sa *Si batola*.
