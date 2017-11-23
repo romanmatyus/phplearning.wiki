@@ -1,0 +1,22 @@
+Napíš program ktorý bude používať premennú $name a $surname.
+
+- Ak bude v premennej `$name` "Michal", program vypíše meno a priezvisko oddelené medzerou.
+- Ak bude v premennej `$name` "Danka", program vypíše meno a priezvisko oddelené medzerou s príponou "ová".
+
+## Pomocné úkážky
+
+```php
+if (/* podmienka*/) {
+	// vykoná sa ak je podmienka splnená
+} elseif (/* iná podmienka */) {
+	// vykoná sa ak je prvá podmienka nesplnená a druhá splnená
+} else {
+	// vykoná sa ak nie je žiadna podmienka splnená
+}
+```
+
+## Príklady
+
+- Ak bude v premennej `$name` "Michal" a v premennej `$surname` "Polák", program vypíše "Michal Polák"
+- Ak bude v premennej `$name` "Danka" a v premennej `$surname` "Polák", program vypíše "Danka Poláková"
+- Ak bude v premennej `$name` "Danka" a v premennej `$surname` "Kováč", program vypíše "Danka Kováčová"
